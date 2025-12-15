@@ -10,7 +10,7 @@ from threading import Thread
 # يفضل وضع التوكنات في Environment Variables في السيرفر لاحقاً للامان
 # لكن حالياً ضعها هنا
 TELEGRAM_TOKEN = "8574416672:AAEt3aOJBv99stk1cOx8rsQ4WCLBXW3Hbsk"
-GEMINI_API_KEY = "AIzaSyAJThOjxhWXhuyLH23o9JbKcfR6AzdGhtQ"
+GEMINI_API_KEY = "AIzaSyCMv_BapYh2e57p6HNG0FLdi_Mu7RC_yDo"
 
 # --- إعداد Gemini ---
 genai.configure(api_key=GEMINI_API_KEY)
